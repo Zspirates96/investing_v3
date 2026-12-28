@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+.env
+.env.*
+
+# Local research and test output
+catalog/
+artifacts/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS and editors
+.DS_Store
+Thumbs.db
