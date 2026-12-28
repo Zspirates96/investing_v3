@@ -40,8 +40,9 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-m 'not live and not external'"
+addopts = "-m 'not live and not external and not extended'"
 markers = [
     "live: tests that may require a live trading system (deselected by default)",
     "external: tests that use a real external service (deselected by default)",
+    "extended: end-to-end and branch-coverage probes (deselected by default; run with -m extended)",
 ]
